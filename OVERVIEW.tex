@@ -1,9 +1,10 @@
 \documentclass[11pt]{article}
 
-\usepackage[margin=0.9in]{geometry}
-\usepackage{amsmath,amssymb}
+\usepackage[margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,xcolor}
 \usepackage{tikz}
-\usepackage[hidelinks]{hyperref}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=green!40!black,urlcolor=blue!45!black]{hyperref}
 
 \usetikzlibrary{arrows.meta,positioning}
 
@@ -30,7 +31,7 @@
 \begin{center}
   {\Large\bfseries Research Overview: Algebraic Complexity, Degree Profiles,}\\[2pt]
   {\Large\bfseries Hilbert-Function Rigidity, and Ultrametric Bounds}\\[5pt]
-  {\normalsize Linh V. H. Le \quad $\cdot$ \quad Companion to \texttt{RESEARCH\_NOTE.pdf} (Problem~34 of Kuca, \texttt{arXiv:2603.18974})}
+  {\normalsize Linh V. H. Le \quad $\cdot$ \quad Companion to \texttt{RESEARCH\_NOTE.pdf} (Problem~34 of Kuca, \href{https://arxiv.org/abs/2603.18974}{arXiv:2603.18974})}
 \end{center}
 
 \vspace{2pt}
@@ -38,26 +39,26 @@
 \vspace{6pt}
 
 \textbf{Sharpest Results.}
-Given $\ell \ge 1$ essentially distinct polynomials $a_1, \dots, a_\ell \in \Z[t]$ (each $a_j$ and $a_i - a_j$ nonconstant), Kuca's Problem~34 (\emph{Upper bound on complexity}, \texttt{arXiv:2603.18974}, Section~6.2; originating in Bergelson--Leibman--Lesigne~2007, Leibman~2010, Frantzikinakis~2016, and Kuca~2023) asks to prove that every nontrivial polynomial identity $Q_0(m) + \sum_{j=1}^\ell Q_j(m + a_j(n)) = 0$ has degree at most $\ell - 1$. We prove this uniformly for all $\ell \ge 1$ by a zero-casework, matrix-free, factorial-free Hasse-derivative argument, and establish four structural theorems that go strictly beyond the uniform $\ell - 1$ ceiling:
+Given $\ell \ge 1$ essentially distinct polynomials $a_1, \dots, a_\ell \in \Z[t]$ (each $a_j$ and $a_i - a_j$ nonconstant), Kuca's Problem~34 (\emph{Upper bound on complexity}, \href{https://arxiv.org/abs/2603.18974}{arXiv:2603.18974}, Section~6.2; originating in Bergelson--Leibman--Lesigne~2007, Leibman~2010, Frantzikinakis~2016, and Kuca~2023) asks to prove that every nontrivial polynomial identity $Q_0(m) + \sum_{j=1}^\ell Q_j(m + a_j(n)) = 0$ has degree at most $\ell - 1$. We prove this uniformly for all $\ell \ge 1$ by a zero-casework, matrix-free, factorial-free Hasse-derivative argument, and establish four structural theorems that go strictly beyond the uniform $\ell - 1$ ceiling:
 \begin{itemize}
   \setlength{\itemsep}{2pt}
-  \item \textbf{Transcendental pivots, affine-linear forms, and sharp degree-profile dominance (Theorem~1, Corollary~2, Proposition~12):} Over any field $K$ with $\operatorname{char}(K) = 0$ or $\operatorname{char}(K) > D$, any nonzero relation $\sum_{j=1}^N Q_j(c_j b(\mathbf{x}) + a_j(\mathbf{x})) = 0$ of degree $D$ (with $b$ transcendental over $K(a_1/c_1, \dots, a_N/c_N)$ and pairwise nonconstant $a_i/c_i - a_j/c_j$, covering mixed pivots and pairwise non-parallel affine-linear forms in $r \ge 2$ variables) obeys $D \le |I^+| - 2 \le N - 2$ and the sorted degree profile $d_{(1)} = d_{(2)} = d_{(3)} = D$, $d_{(k)} \ge D - k + 3$ ($3 \le k \le D + 2$), and $\sum \max(0, \deg Q_j) \ge D(D+5)/2$. Explicit integer power-of-$2$ cascades achieve every coordinate simultaneously over $\Z[t]$ for every $D \ge 1$.
-  \item \textbf{Universal $\{0, 1\}$-step graded monotonicity, affine-pencil rigidity, and Weyl stabilization (Lemma~5, Theorem~6, Corollary~7):} Over any nonzero commutative $K$-algebra ($\operatorname{char}(K) = 0$ or $> k$), adjoining one shift changes $\dim_K(\widetilde{V}_k/\widetilde{V}_{k-1})$ by $0$ or $1$. This forces $r_k \le \max(0, N - 1 - k)$ and $\dim_K(V^*/\cC) \le \binom{N-1}{2}$, with equality for $N \ge 3$ if and only if the normalized shifts form a one-dimensional affine pencil $a_0 + \alpha_j P + \beta_j$. On Weyl systems, Chu--Vandermonde identifies $\operatorname{R\text{-}span}(\Lambda_k(P))^\perp \cong V^*_{\le k}/\cC$, yielding $\dim_{\R} \ws_k(P) \ge \min(\ell, k)$, $W(P) \le \ell$, and uniform $\ell$-step Weyl recurrence stabilization via Hern\'andez~2025.
-  \item \textbf{Ultrametric degree-tree invariants and polarized/true/Host--Kra upgrade (Theorems~9--10, Corollary~11):} Tracking child splitting degrees inside the ultrametric degree tree gives purely combinatorial position-wise bounds $\cA_i \le \cB_i(a_1, \dots, a_N) \le N - 2$, upgraded via tensor products of separating linear functionals to $\cT_i = \HK_i = \Pi_i \le \cB_i^{\mathrm{part}} \le \ell - 1$ (e.g.\ complexity $\le 1$ on $(0, n^d + r_1, 2n^d + r_2, n^e + r_3, 2n^e + r_4)$ for all $1 \le d < e < 2d$).
-  \item \textbf{Exact sharpness and bivariate boundaries (Proposition~12):} Frobenius witnesses break Theorem~1 at $\operatorname{char}(K) = D$ and Lemma~5 at $\operatorname{char}(K) = k$. Without a transcendental pivot, $N = 3$ allows unbounded $D$, and $n$-dependent slopes allow $D = 4$ at $N = 4$ (Euler's quartic), yet $N = 3$ linear-in-$m$ forms still obey a sharp quadratic ceiling $D \le 2$.
+  \item \textbf{Transcendental pivots, affine-linear forms, and sharp degree-profile dominance (Theorem~1.1, Corollary~1.2, Proposition~5.1):} Over any field $K$ with $\operatorname{char}(K) = 0$ or $\operatorname{char}(K) > D$, any nonzero relation $\sum_{j=1}^N Q_j(c_j b(\mathbf{x}) + a_j(\mathbf{x})) = 0$ of degree $D$ (with $b$ transcendental over $K(a_1/c_1, \dots, a_N/c_N)$ and pairwise nonconstant $a_i/c_i - a_j/c_j$, covering mixed pivots and pairwise non-parallel affine-linear forms in $r \ge 2$ variables) obeys $D \le |I^+| - 2 \le N - 2$ and the sorted degree profile $d_{(1)} = d_{(2)} = d_{(3)} = D$, $d_{(k)} \ge D - k + 3$ ($3 \le k \le D + 2$), and $\sum \max(0, \deg Q_j) \ge D(D+5)/2$. Explicit integer power-of-$2$ cascades achieve every coordinate simultaneously over $\Z[t]$ for every $D \ge 1$.
+  \item \textbf{Universal $\{0, 1\}$-step graded monotonicity, affine-pencil rigidity, and Weyl stabilization (Lemma~3.1, Theorem~3.2, Corollary~3.3):} Over any nonzero commutative $K$-algebra ($\operatorname{char}(K) = 0$ or $> k$), adjoining one shift changes $\dim_K(\widetilde{V}_k/\widetilde{V}_{k-1})$ by $0$ or $1$. This forces $r_k \le \max(0, N - 1 - k)$ and $\dim_K(V^*/\cC) \le \binom{N-1}{2}$, with equality for $N \ge 3$ if and only if the normalized shifts form a one-dimensional affine pencil $a_0 + \alpha_j P + \beta_j$. On Weyl systems, Chu--Vandermonde identifies $\operatorname{R\text{-}span}(\Lambda_k(P))^\perp \cong V^*_{\le k}/\cC$, yielding $\dim_{\R} \ws_k(P) \ge \min(\ell, k)$, $W(P) \le \ell$, and uniform $\ell$-step Weyl recurrence stabilization via Hern\'andez~2025.
+  \item \textbf{Ultrametric degree-tree invariants and polarized/true/Host--Kra upgrade (Theorems~4.2--4.3, Corollary~4.4):} Tracking child splitting degrees inside the ultrametric degree tree gives purely combinatorial position-wise bounds $\cA_i \le \cB_i(a_1, \dots, a_N) \le N - 2$, upgraded via tensor products of separating linear functionals to $\cT_i = \HK_i = \Pi_i \le \cB_i^{\mathrm{part}} \le \ell - 1$ (for example, complexity at most $1$ on $(0, n^d + r_1, 2n^d + r_2, n^e + r_3, 2n^e + r_4)$ for all $1 \le d < e < 2d$).
+  \item \textbf{Exact sharpness and bivariate boundaries (Proposition~5.1):} Frobenius witnesses break Theorem~1.1 at $\operatorname{char}(K) = D$ and Lemma~3.1 at $\operatorname{char}(K) = k$. Without a transcendental pivot, $N = 3$ allows unbounded $D$, and $n$-dependent slopes allow $D = 4$ at $N = 4$ (Euler's quartic), yet $N = 3$ linear-in-$m$ forms still obey a sharp quadratic ceiling $D \le 2$.
 \end{itemize}
 
 \textbf{Prior Barrier and Literature Context.}
-Earlier proofs established $D \le \ell - 1$ only for $\ell \le 3$ (Frantzikinakis~2008), $\ell = 4$ (McClendon), and homogeneous progressions (Kuca~2023), because inhomogeneous shifts mix distinct polynomial scales. Recently, Gupta (Dec~2026; Zenodo record~25208353) proved the uniform bound $\cW_i = \cA_i \le \Pi_i = \cT_i = \HK_i \le \ell - 1$ via confluent Vandermonde derivative matrices while separating $\cW_i = 3 < 4 = \HK_i$ (refuting Kuca's Problem~33). Two obstructions shape any proof: rational/entire examples like $(0, t, E/t, t + E/t)$ achieve $D = 3$ at $N = 4$, blocking purely local or Wronskian arguments, while $2T^3 - 3(T+3)^3 + (T+9)^3 - 162(T+4) = 0$ breaks unpadded degree-span bounds across mixed-degree slices.
+Earlier proofs established $D \le \ell - 1$ only for $\ell \le 3$ (Frantzikinakis~2008), $\ell = 4$ (McClendon), and homogeneous progressions (Kuca~2023), because inhomogeneous shifts mix distinct polynomial scales. Recently, Gupta (2026; \href{https://doi.org/10.5281/zenodo.25208353}{doi:10.5281/zenodo.25208353}) proved the uniform bound $\cW_i = \cA_i \le \Pi_i = \cT_i = \HK_i \le \ell - 1$ via confluent Vandermonde derivative matrices while separating $\cW_i = 3 < 4 = \HK_i$ (refuting Kuca's Problem~33). Two obstructions shape any proof: rational/entire examples like $(0, t, E/t, t + E/t)$ achieve $D = 3$ at $N = 4$, blocking purely local or Wronskian arguments, while $2T^3 - 3(T+3)^3 + (T+9)^3 - 162(T+4) = 0$ breaks unpadded degree-span bounds across mixed-degree slices.
 
 \newpage
 
 \textbf{Core Mechanism.}
-Padding every slice polynomial $P_u \in K[T] \setminus \{0\}$ ($\deg P_u \le q$, lowest exponent $p_u$) to a common degree ceiling $q$ and testing against the Hermite polynomial $(x - \alpha_1)^{q - p_1} \prod_{u \ge 2} (x - \alpha_u)^{q - p_u + 1}$ via Hasse derivatives yields the centerpiece estimate (Lemma~3, $\operatorname{char}(K) = 0$ or $> q$):
+Padding every slice polynomial $P_u \in K[T] \setminus \{0\}$ ($\deg P_u \le q$, lowest exponent $p_u$) to a common degree ceiling $q$ and testing against the Hermite polynomial $(x - \alpha_1)^{q - p_1} \prod_{u \ge 2} (x - \alpha_u)^{q - p_u + 1}$ via Hasse derivatives yields the centerpiece estimate (Lemma~2.1, $\operatorname{char}(K) = 0$ or $> q$):
 \[
   \deg^*\!\Biggl(\sum_{u=1}^r P_u(T + \alpha_u)\Biggr) \;\ge\; q + 1 - \sum_{u=1}^r (q - p_u + 1).
 \]
-Peeling the top $n$-degree $D$ inductively feeds this single inequality at ceiling $q = \lfloor W_* / D \rfloor$ with zero case splits (Lemma~4), while the same bound drives the ultrametric peeling of Theorem~9; together with the independent Hasse-derivative monotonicity law (Lemma~5), this powers the paper's three structural branches alongside the sharpness and bivariate boundaries of Proposition~12:
+Peeling the top $n$-degree $D$ inductively feeds this single inequality at ceiling $q = \lfloor W_* / D \rfloor$ with zero case splits (Lemma~2.2), while the same bound drives the ultrametric peeling of Theorem~4.2; together with the independent Hasse-derivative monotonicity law (Lemma~3.1), this powers the paper's three structural branches alongside the sharpness and bivariate boundaries of Proposition~5.1:
 
 \begin{center}
 \begin{tikzpicture}[
@@ -66,22 +67,22 @@ Peeling the top $n$-degree $D$ inductively feeds this single inequality at ceili
   core/.style={draw, thick, rounded corners=3pt, align=center, font=\footnotesize\bfseries, inner sep=4.5pt, fill=blue!7},
   >=Stealth
 ]
-  \node[core] (L3) {Lemma 3: Hermite--Hasse\\Shifted-Sum Bound};
-  \node[core, right=of L3] (L4) {Lemma 4: Weighted\\Top-Degree Peeling};
-  \node[box, above right=7mm and 8mm of L4] (T1) {Thm 1 \& Cor 2: Transcendental\\Pivots, Affine Forms, Profile\\$(D, D, D, D-1, \dots, 1)$};
-  \node[box, right=8mm of L4] (T6) {Thm 6 \& Cor 7: Hilbert Bounds,\\Affine-Pencil Rigidity,\\$\dim \ws_k(P) \ge \min(\ell, k)$, $W(P)\le \ell$};
-  \node[box, below=3mm of L4] (L5) {Lemma 5: Universal\\$\{0, 1\}$-Step Monotonicity};
-  \node[box, below right=13mm and 8mm of L4] (T9) {Thms 9--10 \& Cor 11:\\Ultrametric Tree $\cB_i$ \&\\Tensor Upgrade to $\cT_i = \HK_i = \Pi_i$};
+  \node[core] (L21) {Lemma 2.1: Hermite--Hasse\\Shifted-Sum Bound};
+  \node[core, right=of L21] (L22) {Lemma 2.2: Weighted\\Top-Degree Peeling};
+  \node[box, above right=7mm and 8mm of L22] (T11) {Thm 1.1 \& Cor 1.2: Transcendental\\Pivots, Affine Forms, Profile\\$(D, D, D, D-1, \dots, 1)$};
+  \node[box, right=8mm of L22] (T32) {Thm 3.2 \& Cor 3.3: Hilbert Bounds,\\Affine-Pencil Rigidity,\\$\dim \ws_k(P) \ge \min(\ell, k)$, $W(P)\le \ell$};
+  \node[box, below=3mm of L22] (L31) {Lemma 3.1: Universal\\$\{0, 1\}$-Step Monotonicity};
+  \node[box, below right=13mm and 8mm of L22] (T42) {Thms 4.2--4.3 \& Cor 4.4:\\Ultrametric Tree $\cB_i$ \&\\Tensor Upgrade to $\cT_i = \HK_i = \Pi_i$};
 
-  \draw[->, thick] (L3) -- (L4);
-  \draw[->, thick] (L4) -- (T1.west);
-  \draw[->, thick] (T1.south) -- (T6.north);
-  \draw[->, thick] (L5.east) -- (T6.west);
-  \draw[->, thick] (L3.south) |- (T9.west);
+  \draw[->, thick] (L21) -- (L22);
+  \draw[->, thick] (L22) -- (T11.west);
+  \draw[->, thick] (T11.south) -- (T32.north);
+  \draw[->, thick] (L31.east) -- (T32.west);
+  \draw[->, thick] (L21.south) |- (T42.west);
 \end{tikzpicture}
 \end{center}
 
 \textbf{Verification and Trust Boundary.}
-The resolution of Kuca's Problem~34 (that every $\ell \ge 1$ essentially distinct integer polynomials have algebraic complexity at most $\ell - 1$) is computer-checked in Lean without custom axioms or unproven assumptions, via full-field formalizations of Lemma~3 and Lemma~4 and Corollary~2(1) over $\Z[t]$, archived at \url{https://doi.org/10.5281/zenodo.25361647}. The structural refinements---transcendental-pivot and affine-linear transfer, sharp degree-profile dominance, universal $\{0, 1\}$-step graded monotonicity, affine-pencil rigidity, Weyl-polynomial growth and $\ell$-step recurrence stabilization (invoking Kuca~2023 Theorem~1.18 and Hern\'andez~2025 Lemma~2.6 and Theorems~A--B), ultrametric degree-tree and polarized/true/Host--Kra complexity bounds (invoking Gupta~2026 Theorem~1.2), and all sharpness constructions and $N = 3$ variable-slope bounds---are proved analytically in \texttt{RESEARCH\_NOTE.pdf}.
+The resolution of Kuca's Problem~34 (that every $\ell \ge 1$ essentially distinct integer polynomials have algebraic complexity at most $\ell - 1$) is computer-checked in Lean without custom axioms or unproven assumptions, via full-field formalizations of Lemma~2.1 and Lemma~2.2 and Corollary~1.2(a) over $\Z[t]$, archived at \url{https://doi.org/10.5281/zenodo.25361647}. The structural refinements---transcendental-pivot and affine-linear transfer, sharp degree-profile dominance, universal $\{0, 1\}$-step graded monotonicity, affine-pencil rigidity, Weyl-polynomial growth and $\ell$-step recurrence stabilization (invoking Kuca~2023 Theorem~1.18 and Hern\'andez~2025 Lemma~2.6 and Theorems~A--B), ultrametric degree-tree and polarized/true/Host--Kra complexity bounds (invoking Gupta~2026 Theorem~1.2), and all sharpness constructions and $N = 3$ variable-slope bounds---are proved analytically in \texttt{RESEARCH\_NOTE.pdf}.
 
 \end{document}
