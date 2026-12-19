@@ -7,7 +7,7 @@ authors:
   - given-names: "Linh V. H."
     family-names: "Le"
     orcid: "https://orcid.org/0009-0009-4743-5806"
-abstract: "We prove that any l >= 1 essentially distinct integer polynomials have algebraic complexity at most l - 1 by a matrix-free, factorial-free Hasse-derivative argument, and establish four structural refinements. First, over any field K of characteristic 0 or exceeding the relation degree D, any nontrivial relation sum_j=1^N Q_j(c_j b(x) + a_j(x)) = 0 on N >= 2 transcendental-pivot forms (or pairwise non-parallel affine-linear forms in at least two variables) obeys D <= |j : Q_j != 0| - 2 <= N - 2 and a sharp degree-profile law with sum_j=1^N max(0, deg Q_j) >= D(D + 5)/2, attained over Z[t] by power-of-2 cascades. Second, universal 0, 1-step graded span monotonicity yields sharp Hilbert-function bounds, affine-pencil rigidity for the C(N - 1, 2) relation-dimension ceiling, and uniform l-step Weyl recurrence stabilization. Third, ultrametric degree-tree invariants refine position-wise algebraic, polarized, true, and Host-Kra complexity. Finally, we prove threshold sharpness and the sharp bound D <= 2 for three linear-in-m variable-slope forms."
+abstract: "We give an independent, matrix-free, factorial-free Hasse-derivative proof that any l >= 1 essentially distinct integer polynomials have algebraic complexity at most l - 1 (the bound posed in Problem 34 of Kuca, arXiv:2603.18974, and previously proved via confluent Vandermonde derivative matrices by A. Gupta, doi:10.5281/zenodo.25208353), and establish four structural refinements. First (Theorem 1.1 and Corollary 1.2), over any field K of characteristic 0 or exceeding the relation degree D, consider N >= 2 polynomial forms c_j b(x) + a_j(x) in K[x_1, ..., x_s] with nonzero slopes c_j in K*, pairwise nonconstant normalized shift differences a_i/c_i - a_j/c_j not in K (i != j), and pivot b(x) transcendental over K(a_1/c_1, ..., a_N/c_N) (or pairwise non-parallel affine-linear forms in at least two variables); any nontrivial relation sum_{j=1}^N Q_j(c_j b(x) + a_j(x)) = 0 of maximum degree D obeys D <= |{j : Q_j != 0}| - 2 <= N - 2 and, when D >= 1, a sharp degree-profile law with sum_{j=1}^N max(0, deg Q_j) >= D(D + 5)/2, attained over Z[t] by power-of-2 cascades. Second (Lemma 3.1, Theorem 3.2, and Corollary 3.3), universal {0, 1}-step graded span monotonicity over any nonzero commutative K-algebra with char(K) = 0 or char(K) > k yields sharp graded Hilbert-function and relation-space bounds for these separated polynomial forms (N >= 2, or a nonconstant form when N = 1) and for pairwise non-parallel affine-linear forms in at least two variables: for every k >= 0 with char(K) = 0 or char(K) > k (giving the degree cutoff k < char(K) in positive characteristic), the degree-truncated relation space modulo constants satisfies dim_K(V^*_{<= k} / C) <= sum_{t=1}^k max(0, N - 1 - t) <= C(N - 1, 2), and when char(K) = 0 the full relation space obeys dim_K(V^* / C) <= C(N - 1, 2) and dim_K(V^*) <= C(N, 2); moreover, for N >= 3 separated polynomial forms under the characteristic hypothesis char(K) = 0 or char(K) > N - 2, equality dim_K(V^*_{<= N - 2} / C) = C(N - 1, 2) for relations through degree N - 2 holds if and only if the normalized shifts a_j/c_j form a one-dimensional affine pencil. On Weyl systems, this gives sharp Weyl-polynomial growth dim_R w_k(P) >= min(l, k) and uniform l-step Weyl recurrence stabilization. Third (Section 4), ultrametric degree-tree invariants refine position-wise algebraic, polarized, true, and Host-Kra complexity. Finally (Proposition 5.1), we prove threshold sharpness and the sharp quadratic ceiling D <= 2 for three linear-in-m variable-slope forms P_j(m, n) = c_j(n) m + a_j(n) over a field K of characteristic zero with nonzero slopes c_j(n) != 0 such that no pair differ by a constant after rescaling one form by a nonzero scalar (P_i - lambda P_j not in K for all i != j and lambda in K*)."
 license: "Apache-2.0"
 repository-code: "https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity"
 date-released: "2026-12-19"
@@ -28,6 +28,14 @@ keywords:
   - "Hasse derivatives"
   - "Hilbert function"
 references:
+  - type: article
+    title: "What polynomial progressions see: Polarization and true complexity"
+    authors:
+      - given-names: "A."
+        family-names: "Gupta"
+    year: 2026
+    doi: "10.5281/zenodo.25208353"
+    url: "https://doi.org/10.5281/zenodo.25208353"
   - type: article
     title: "Joint ergodicity — 40 years on"
     authors:

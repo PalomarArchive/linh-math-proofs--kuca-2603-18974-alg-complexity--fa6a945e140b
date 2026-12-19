@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Algebraic Complexity, Sharp Degree Profiles, Hilbert-Function Rigidity, and Ultrametric Bounds for Polynomial Progressions"
-  description: "We prove that any l >= 1 essentially distinct integer polynomials have algebraic complexity at most l - 1 by a matrix-free, factorial-free Hasse-derivative argument, and establish four structural refinements. First, over any field K of characteristic 0 or exceeding the relation degree D, any nontrivial relation sum_j=1^N Q_j(c_j b(x) + a_j(x)) = 0 on N >= 2 transcendental-pivot forms (or pairwise non-parallel affine-linear forms in at least two variables) obeys D <= |j : Q_j != 0| - 2 <= N - 2 and a sharp degree-profile law with sum_j=1^N max(0, deg Q_j) >= D(D + 5)/2, attained over Z[t] by power-of-2 cascades. Second, universal 0, 1-step graded span monotonicity yields sharp Hilbert-function bounds, affine-pencil rigidity for the C(N - 1, 2) relation-dimension ceiling, and uniform l-step Weyl recurrence stabilization. Third, ultrametric degree-tree invariants refine position-wise algebraic, polarized, true, and Host-Kra complexity. Finally, we prove threshold sharpness and the sharp bound D <= 2 for three linear-in-m variable-slope forms."
+  description: "We give an independent, matrix-free, factorial-free Hasse-derivative proof that any l >= 1 essentially distinct integer polynomials have algebraic complexity at most l - 1 (the bound posed in Problem 34 of Kuca, arXiv:2603.18974, and previously proved via confluent Vandermonde derivative matrices by A. Gupta, doi:10.5281/zenodo.25208353), and establish four structural refinements. First (Theorem 1.1 and Corollary 1.2), over any field K of characteristic 0 or exceeding the relation degree D, consider N >= 2 polynomial forms c_j b(x) + a_j(x) in K[x_1, ..., x_s] with nonzero slopes c_j in K*, pairwise nonconstant normalized shift differences a_i/c_i - a_j/c_j not in K (i != j), and pivot b(x) transcendental over K(a_1/c_1, ..., a_N/c_N) (or pairwise non-parallel affine-linear forms in at least two variables); any nontrivial relation sum_{j=1}^N Q_j(c_j b(x) + a_j(x)) = 0 of maximum degree D obeys D <= |{j : Q_j != 0}| - 2 <= N - 2 and, when D >= 1, a sharp degree-profile law with sum_{j=1}^N max(0, deg Q_j) >= D(D + 5)/2, attained over Z[t] by power-of-2 cascades. Second (Lemma 3.1, Theorem 3.2, and Corollary 3.3), universal {0, 1}-step graded span monotonicity over any nonzero commutative K-algebra with char(K) = 0 or char(K) > k yields sharp graded Hilbert-function and relation-space bounds for these separated polynomial forms (N >= 2, or a nonconstant form when N = 1) and for pairwise non-parallel affine-linear forms in at least two variables: for every k >= 0 with char(K) = 0 or char(K) > k (giving the degree cutoff k < char(K) in positive characteristic), the degree-truncated relation space modulo constants satisfies dim_K(V^*_{<= k} / C) <= sum_{t=1}^k max(0, N - 1 - t) <= C(N - 1, 2), and when char(K) = 0 the full relation space obeys dim_K(V^* / C) <= C(N - 1, 2) and dim_K(V^*) <= C(N, 2); moreover, for N >= 3 separated polynomial forms under the characteristic hypothesis char(K) = 0 or char(K) > N - 2, equality dim_K(V^*_{<= N - 2} / C) = C(N - 1, 2) for relations through degree N - 2 holds if and only if the normalized shifts a_j/c_j form a one-dimensional affine pencil. On Weyl systems, this gives sharp Weyl-polynomial growth dim_R w_k(P) >= min(l, k) and uniform l-step Weyl recurrence stabilization. Third (Section 4), ultrametric degree-tree invariants refine position-wise algebraic, polarized, true, and Host-Kra complexity. Finally (Proposition 5.1), we prove threshold sharpness and the sharp quadratic ceiling D <= 2 for three linear-in-m variable-slope forms P_j(m, n) = c_j(n) m + a_j(n) over a field K of characteristic zero with nonzero slopes c_j(n) != 0 such that no pair differ by a constant after rescaling one form by a nonzero scalar (P_i - lambda P_j not in K for all i != j and lambda in K*)."
   authors:
     - "Linh V. H. Le"
   license: "Apache-2.0"
@@ -15,29 +15,38 @@ classification:
   msc2020: ["37A44", "11B30", "12E05", "37A15", "13P99"]
 
 sources:
-  - title: "Algebraic Complexity, Sharp Degree Profiles, Hilbert-Function Rigidity, and Ultrametric Bounds for Polynomial Progressions"
+  - title: "What polynomial progressions see: Polarization and true complexity"
     authors:
-      - "Linh V. H. Le"
-    id: "url:https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity"
-    type: "original-proof"
-    location: "https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity/blob/main/RESEARCH_NOTE.pdf"
-    relationship: "other"
-    note: "Accompanying self-contained mathematical note RESEARCH_NOTE.pdf at repository root."
-    license: "Apache-2.0"
+      - "A. Gupta"
+    id: "doi:10.5281/zenodo.25208353"
+    type: "preprint"
+    location: "Lemma 2.1, Corollary 2.2, and Theorems 1.2–1.4 (https://doi.org/10.5281/zenodo.25208353)"
+    relationship: "independently-proves"
+    note: "Prior preprint proving the uniform position-wise algebraic complexity bound l - 1 via confluent Vandermonde derivative matrices, which excludes any degree-l relation at every coordinate and thus implies the global bound posed in Kuca's Problem 34. The present Lean formalization gives an independent, matrix-free, factorial-free Hasse-derivative proof of the global algebraic complexity bound <= l - 1."
+    license: "unknown"
   - title: "Joint ergodicity — 40 years on"
     authors:
       - "Borys Kuca"
     id: "arxiv:2603.18974"
     type: "paper"
-    location: "https://arxiv.org/abs/2603.18974"
+    location: "Section 6.2, Problem 34 (https://arxiv.org/abs/2603.18974)"
     relationship: "background"
-    note: "Resolves Problem 34 (Upper bound on complexity, label Pr: upper bound on complexity) in Section 6.2 of Borys Kuca, Joint ergodicity — 40 years on (arXiv:2603.18974), recording the open problem of Bergelson-Leibman-Lesigne (2007, Section 5), Leibman (2010, Section 0.9), Frantzikinakis (2016, Problem 9), and Kuca (2023, Conjecture 1.9). Also establishes sharp degree-profile dominance, universal {0,1}-step graded span monotonicity, sharp graded Hilbert-function and affine-pencil rigidity, sharp Weyl-polynomial growth dim_R w_k(P) >= min(l, k) and uniform l-step Weyl recurrence stabilization (confirming the Bergelson-Leibman-Lesigne 2007 conjecture W(P) <= l recalled in Hernandez 2025, Section 3, equivalent to the uniform bound W(a) <= l - 1 also proved in Gupta 2026), ultrametric degree-tree and polarized/true/Host-Kra complexity bounds, and sharp threshold and bivariate non-separation boundaries."
+    note: "Gives an independent, matrix-free, factorial-free Hasse-derivative proof of the algebraic complexity bound <= l - 1 posed in Problem 34 (Upper bound on complexity, label Pr: upper bound on complexity) in Section 6.2 of Borys Kuca, Joint ergodicity — 40 years on (arXiv:2603.18974), recording the open problem of Bergelson-Leibman-Lesigne (2007, Section 5), Leibman (2010, Section 0.9), Frantzikinakis (2016, Problem 9), and Kuca (2023, Conjecture 1.9), previously established via confluent Vandermonde derivative matrices by A. Gupta (2026, doi:10.5281/zenodo.25208353). Also establishes sharp degree-profile dominance, universal {0,1}-step graded span monotonicity, sharp graded Hilbert-function and degree-truncated relation-space bounds with affine-pencil rigidity through degree N - 2, sharp Weyl-polynomial growth dim_R w_k(P) >= min(l, k) and uniform l-step Weyl recurrence stabilization (confirming the Bergelson-Leibman-Lesigne 2007 conjecture W(P) <= l recalled in Hernandez 2025, Section 3, equivalent to the uniform bound W(a) <= l - 1 also proved in Gupta 2026), ultrametric degree-tree and polarized/true/Host-Kra complexity bounds, and sharp threshold and bivariate non-separation boundaries."
     license: "unknown"
+  - title: "Algebraic Complexity, Sharp Degree Profiles, Hilbert-Function Rigidity, and Ultrametric Bounds for Polynomial Progressions"
+    authors:
+      - "Linh V. H. Le"
+    id: "url:https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity"
+    type: "note"
+    location: "https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity/blob/main/RESEARCH_NOTE.pdf"
+    relationship: "other"
+    note: "Accompanying self-contained mathematical note RESEARCH_NOTE.pdf at repository root presenting an independent, matrix-free, factorial-free Hasse-derivative proof of the algebraic complexity bound <= l - 1 posed in Kuca's Problem 34 (previously proved via confluent Vandermonde derivative matrices by A. Gupta, doi:10.5281/zenodo.25208353), together with additional analytic structural refinements."
+    license: "Apache-2.0"
 
 related_formalizations: []
 
 status:
-  scope: "Mechanized unconditionally across four sorry-free Lean modules (Defs.lean, HermiteHasse.lean, WeightedBound.lean, Solution.lean) and independently verified using only the three standard axioms (propext, Quot.sound, Classical.choice; zero custom axioms). HermiteHasse.lean formalizes Lemma 2.1 (hermite_hasse_vanishing_bound and hermite_hasse_shifted_sum_bound) over any field K where C(q, k) != 0 for 0 <= k <= q; WeightedBound.lean formalizes Lemma 2.2 (weighted_top_monomial_bound) over any field K where C(q, k) != 0 for 0 <= k <= q <= M; Solution.lean formalizes Corollary 1.2(a) (algebraic_relation_degree_bound), isAlgIndepOfDegree_of_ge, upperBoundOnComplexity, answer := true, and main_target, resolving Problem 34 of arXiv:2603.18974 for all l >= 1 and all essentially distinct integer polynomials. The structural extensions in RESEARCH_NOTE.pdf (Theorem 1.1 transcendental-pivot and degree-profile dominance, Corollary 1.2(b)-(c), Lemma 3.1, Theorem 3.2, Corollary 3.3, Definition 4.1, Theorems 4.2-4.3, Corollary 4.4, and Proposition 5.1) are proved analytically in RESEARCH_NOTE.pdf and are not formalized in Lean."
+  scope: "Mechanized unconditionally across four sorry-free Lean modules (Defs.lean, HermiteHasse.lean, WeightedBound.lean, Solution.lean) and independently verified using only the three standard axioms (propext, Quot.sound, Classical.choice; zero custom axioms). HermiteHasse.lean formalizes Lemma 2.1 (hermite_hasse_vanishing_bound and hermite_hasse_shifted_sum_bound) over any field K where C(q, k) != 0 for 0 <= k <= q; WeightedBound.lean formalizes Lemma 2.2 (weighted_top_monomial_bound) over any field K where C(q, k) != 0 for 0 <= k <= q <= M; Solution.lean formalizes Corollary 1.2(a) (algebraic_relation_degree_bound), isAlgIndepOfDegree_of_ge, upperBoundOnComplexity, answer := true, and main_target, giving an independent Hasse-derivative proof of the bound posed in Problem 34 of arXiv:2603.18974 (previously proved via confluent Vandermonde derivative matrices by A. Gupta, doi:10.5281/zenodo.25208353) for all l >= 1 and all essentially distinct integer polynomials. The structural extensions in RESEARCH_NOTE.pdf (Theorem 1.1 transcendental-pivot and degree-profile dominance, Corollary 1.2(b)-(c), Lemma 3.1, Theorem 3.2, Corollary 3.3, Definition 4.1, Theorems 4.2-4.3, Corollary 4.4, and Proposition 5.1) are proved analytically in RESEARCH_NOTE.pdf and are not formalized in Lean."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -73,10 +82,10 @@ review:
 alignment:
   namespace: "Kuca2603AlgComplexity"
   statements:
-    - source: "Algebraic Complexity, Sharp Degree Profiles, Hilbert-Function Rigidity, and Ultrametric Bounds for Polynomial Progressions"
+    - source: "Problem 34 (Upper bound on complexity) of Kuca (arXiv:2603.18974, Section 6.2); independent Hasse-derivative proof of the <= l - 1 algebraic complexity bound previously proved by A. Gupta (doi:10.5281/zenodo.25208353)"
       lean: "Kuca2603AlgComplexity.main_target"
       module: "Challenge"
       status: "proved"
-      note: "Mechanically checked in Lean 4 via Comparator."
+      note: "Mechanically checked in Lean 4 via Comparator; independent Hasse-derivative proof (Corollary 1.2(a) of RESEARCH_NOTE.pdf)."
 
 acknowledgements: "Built on Lean 4 and Mathlib."
