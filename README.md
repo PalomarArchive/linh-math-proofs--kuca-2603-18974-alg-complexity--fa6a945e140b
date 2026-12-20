@@ -1,11 +1,12 @@
 # Algebraic Complexity, Sharp Degree Profiles, and Hilbert-Function Rigidity for Polynomial Progressions
 
-[![Palomar Mechanical Preflight](https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity/actions/workflows/palomar-preflight.yml/badge.svg)](https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity/actions/workflows/palomar-preflight.yml)
+[![Palomar Verified (PALOMAR-2026-12-19-000302)](https://img.shields.io/badge/Palomar-Verified-2ea44f)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000302&version=1) [![Palomar Mechanical Preflight](https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity/actions/workflows/palomar-preflight.yml/badge.svg)](https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity/actions/workflows/palomar-preflight.yml)
 
 **Author:** Linh V. H. Le (ORCID: [0009-0009-4743-5806](https://orcid.org/0009-0009-4743-5806))  
+**Palomar Registry (Lean-verified):** [PALOMAR-2026-12-19-000302](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000302&version=1)  
 **Zenodo Archive (Concept DOI):** [https://doi.org/10.5281/zenodo.25361647](https://doi.org/10.5281/zenodo.25361647)  
 **Source Problem:** [arXiv:2603.18974](https://arxiv.org/abs/2603.18974)  
-**Read:** [Overview](OVERVIEW.pdf) · [Research Note](RESEARCH_NOTE.pdf) · [Review Guide](REVIEW_GUIDE.md)
+**Read:** [Overview](OVERVIEW.pdf) · [Research Note](RESEARCH_NOTE.pdf) · [Review Guide](REVIEW_GUIDE.md) · [Palomar Registry](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000302&version=1)
 
 ## Quick Idea (Overview)
 
@@ -59,6 +60,7 @@ See [`REVIEW_GUIDE.md`](REVIEW_GUIDE.md) for the verbatim specification, module 
 
 | check | result |
 |---|---|
+| Palomar Registry | VERIFIED — independently re-checked and registered as [`PALOMAR-2026-12-19-000302`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000302&version=1). |
 | Lean kernel & Comparator | PASS — verified with `lake build`, `leanchecker`, and `lake comparator --paranoid` (`0` `sorry` in proof modules; axioms: `propext`, `Quot.sound`, `Classical.choice`). |
 | Static anti-cheating scan | PASS (`files=5 violations=0`) — comment-stripped scan for `sorry`, `admit`, `axiom`, `native_decide`, `implemented_by`, `extern`, `unsafe`, `opaque`, `partial def`, and metaprogramming (`Challenge.lean` target stubs exempt from `sorry` only). |
 | Frozen specification digests | `Challenge.lean` `646658b2c697ce4b…`, `Defs.lean` `9d4581c170018a95…` (full SHA-256 in [`REVIEW_GUIDE.md`](REVIEW_GUIDE.md)). |
