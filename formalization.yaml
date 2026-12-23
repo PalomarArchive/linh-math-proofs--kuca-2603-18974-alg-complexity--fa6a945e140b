@@ -15,14 +15,23 @@ classification:
   msc2020: ["37A44", "11B30", "12E05", "37A15", "13P99"]
 
 sources:
+  - title: "What polynomial progressions see: Polarization and true complexity"
+    authors:
+      - "A. Gupta"
+    id: "doi:10.5281/zenodo.25208353"
+    type: "preprint"
+    location: "Lemma 2.1, Corollary 2.2, and Theorems 1.2–1.4 (https://doi.org/10.5281/zenodo.25208353)"
+    relationship: "independently-proves"
+    note: "Earlier preprint proving the uniform upper bound l - 1 on position-wise algebraic complexity via confluent Vandermonde derivative matrices, which implies the global bound posed in Problem 34 of Kuca (arXiv:2603.18974). The selected Lean result Kuca2603AlgComplexity.main_target (UpperBoundOnComplexity) is this previously proved bound; the present formalization independently proves it via a matrix-free, factorial-free Hasse-derivative argument."
+    license: "unknown"
   - title: "Algebraic Complexity, Sharp Degree Profiles, and Hilbert-Function Rigidity for Polynomial Progressions"
     authors:
       - "Linh V. H. Le"
     id: "url:https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity"
-    type: "original-proof"
+    type: "note"
     location: "https://github.com/linh-math-proofs/kuca-2603-18974-alg-complexity/blob/main/RESEARCH_NOTE.pdf"
     relationship: "other"
-    note: "Accompanying self-contained mathematical note RESEARCH_NOTE.pdf at repository root."
+    note: "Accompanying self-contained mathematical note RESEARCH_NOTE.pdf at repository root giving an independent, matrix-free, factorial-free Hasse-derivative proof of the algebraic complexity bound <= l - 1 posed in Problem 34 of Kuca (arXiv:2603.18974), which was previously proved via confluent Vandermonde derivative matrices by A. Gupta (doi:10.5281/zenodo.25208353), together with the additional structural results it contains (Theorem 1.1, Corollary 1.2(b)-(c), Lemma 3.1, Theorem 3.2, Corollary 3.3, Proposition 4.1), which are proved analytically and not formalized in Lean."
     license: "Apache-2.0"
   - title: "Joint ergodicity — 40 years on"
     authors:
